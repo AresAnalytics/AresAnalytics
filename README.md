@@ -1,118 +1,124 @@
 <div align="center">
 
-```text
-███████████████████████████████████████████████████
-████   ███  █   █  ███  █        ████  █████ █   █
-█   █ █   █ ██  █ █   █ █        █   █ █     █   █
-████  █   █ █ █ █ █████ █        █   █ ████  █   █
-█  █  █   █ █  ██ █   █ █        █   █ █      █ █
-█   █  ███  █   █ █   █ █████ ██ ████  █████   █
-███████████████████████████████████████████████████
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00D4FF,50:0066FF,100:7A00FF&text=Ronal&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20Web%20Apps%20%26%20Systems&descSize=20&descAlignY=60&animation=fadeIn&section=header" alt="Ronal banner" width="100%">
 
-# FULLSTACK DEVELOPER — WEB APPS & SYSTEMS
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=640&height=40&lines=Building+scalable+web+apps;Creando+aplicaciones+web+y+sistemas;Next.js+%C2%B7+Nest.js+%C2%B7+React+%C2%B7+Python;Open+to+work+%C2%B7+Disponible+para+trabajar" alt="typing">
 
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK%20%2F%20DISPONIBLE-FF3B00?style=for-the-badge&labelColor=000000" alt="Open to work">
-<img src="https://img.shields.io/badge/LOCATION-REMOTE%20%2F%20WORLDWIDE-000000?style=for-the-badge" alt="Remote">
+<br>
 
-**[ PORTFOLIO → RONAL-DEV.VERCEL.APP ](https://ronal-dev.vercel.app)**
+<a href="https://ronal-dev.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-ronal--dev.vercel.app-0066FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:ronaldoares77@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-00B8D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/STATUS-Open%20to%20work-7A00FF?style=for-the-badge" alt="Open to work">
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=AresAnalytics&color=0066FF&style=flat-square&label=PROFILE+VIEWS" alt="views">
 
 </div>
 
 <br>
 
-## ■ 00 // TERMINAL
-
-```js
-const developer = {
-  name: "Ronal",
-  github: "AresAnalytics",
-  role: "Fullstack",
-  specialty: "Web Apps & Systems",
-  stack: ["Next.js", "Nest.js", "React", "Python", "Docker"],
-  status: "OPEN TO WORK / DISPONIBLE PARA TRABAJAR"
-};
-```
-
----
-
-## ■ 01 // ABOUT · SOBRE MÍ
-
-| 🇬🇧 EN | 🇪🇸 ES |
-| :-- | :-- |
-| Fullstack developer building web apps and management systems. I turn ideas into working, scalable products. | Desarrollador Fullstack que crea aplicaciones web y sistemas de gestión. Convierto ideas en productos funcionales y escalables. |
-| I care about solid architecture, strict types and security from day one. No decoration, no over-engineering. | Me importan la arquitectura sólida, los tipos estrictos y la seguridad desde el primer día. Sin adornos, sin sobreingeniería. |
-| **Looking for a job.** Remote first. | **Busco empleo.** Remoto primero. |
-
----
-
-## ■ 02 // STACK
-
-**FRONTEND**<br>
-<img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="NEXT.JS"> <img src="https://img.shields.io/badge/REACT-000000?style=for-the-badge&logo=react&logoColor=white" alt="REACT"> <img src="https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TYPESCRIPT"> <img src="https://img.shields.io/badge/TAILWIND-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TAILWIND">
-
-**BACKEND**<br>
-<img src="https://img.shields.io/badge/NEST.JS-000000?style=for-the-badge&logo=nestjs&logoColor=white" alt="NEST.JS"> <img src="https://img.shields.io/badge/NODE.JS-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="NODE.JS"> <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="PYTHON"> <img src="https://img.shields.io/badge/tRPC-000000?style=for-the-badge&logo=trpc&logoColor=white" alt="tRPC"> <img src="https://img.shields.io/badge/PRISMA-000000?style=for-the-badge&logo=prisma&logoColor=white" alt="PRISMA"> <img src="https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="POSTGRESQL"> <img src="https://img.shields.io/badge/REDIS-000000?style=for-the-badge&logo=redis&logoColor=white" alt="REDIS">
-
-**INFRA**<br>
-<img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white" alt="DOCKER"> <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="GIT"> <img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="VERCEL"> <img src="https://img.shields.io/badge/RAILWAY-000000?style=for-the-badge&logo=railway&logoColor=white" alt="RAILWAY">
-
 ```text
-[■■■■■■■■■■] NEXT.JS     [■■■■■■■■■■] TYPESCRIPT
-[■■■■■■■■■□] tRPC        [■■■■■■■■■□] PRISMA
-[■■■■■■■■□□] DOCKER      [■■■■■■■■□□] AUTH.JS
+╭───────────────────────────────────────────────╮
+│ ●  ●  ●            ronal@dev ~ whoami         │
+├───────────────────────────────────────────────┤
+│ › role     Fullstack Developer                │
+│ › focus    Web Apps & Systems                 │
+│ › stack    Next.js · Nest.js · React · Python │
+│ › infra    Docker · PostgreSQL · Redis        │
+│ › status   ● open to work                     │
+╰───────────────────────────────────────────────╯
 ```
 
-> NOW LEARNING / APRENDIENDO AHORA → RUST
+<br>
 
----
+## ✦ About · Sobre mí
 
-## ■ 03 // PROJECTS · PROYECTOS
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| PROJECT | STACK | LINK |
-| :-- | :-- | :-- |
-| **E-COMMERCE PLATFORM** — payments, inventory, admin panel | Next.js · tRPC · Prisma · Stripe | [CODE →](https://github.com/AresAnalytics/REPO-NAME) |
-| **SAAS DASHBOARD** — analytics, reports, collaboration | Next.js · TypeScript · Redis · Docker | [CODE →](https://github.com/AresAnalytics/REPO-NAME) |
-| **CRM SYSTEM** — pipeline, automation, reports | Next.js · WebSocket · PostgreSQL | [CODE →](https://github.com/AresAnalytics/REPO-NAME) |
-| **PLATAFORMAS 2D** — platformer game with level editor | JavaScript · three.js | [CODE →](https://github.com/AresAnalytics/REPO-NAME) |
+**🇬🇧 English**
 
----
+Fullstack developer who builds web apps and management systems. I turn ideas into scalable, high-performance products.
 
-## ■ 04 // PRINCIPLES · PRINCIPIOS
+I care about clean architecture, strict typing and security from day one. I'm currently **looking for a job** (remote first).
 
-```text
-[X] CLEAN ARCHITECTURE   Arquitectura limpia, SOLID.
-[X] SIMPLICITY FIRST     Código claro antes que trucos.
-[X] TYPE SAFETY          TypeScript no es opcional.
-[X] SECURE BY DEFAULT    Seguridad desde el día uno.
-```
+</td>
+<td width="50%" valign="top">
 
----
+**🇪🇸 Español**
 
-## ■ 05 // STATS
+Desarrollador Fullstack que crea aplicaciones web y sistemas de gestión. Convierto ideas en productos escalables y de alto rendimiento.
+
+Me importan la arquitectura limpia, el tipado estricto y la seguridad desde el primer día. Actualmente **busco empleo** (remoto primero).
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## ✦ Tech Stack
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?user=AresAnalytics&hide_border=false&border_radius=0&bg_color=FFFFFF&title_color=000000&text_color=000000&border_color=000000&icon_color=FF3B00&show_icons=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?user=AresAnalytics&hide_border=false&border_radius=0&bg_color=FFFFFF&title_color=000000&text_color=000000&border_color=000000&layout=compact" alt="Top languages">
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nestjs,nodejs,py,prisma,postgres,redis,docker,git,vercel&theme=dark&perline=13" alt="Tech stack">
 
-</div>
-
----
-
-## ■ 06 // CONTACT · CONTACTO
-
-| | |
-| :-- | :-- |
-| **EMAIL** | [ronaldoares77@gmail.com](mailto:ronaldoares77@gmail.com) |
-| **WEB** | [ronal-dev.vercel.app](https://ronal-dev.vercel.app) |
-| **GITHUB** | [@AresAnalytics](https://github.com/AresAnalytics) |
-| **BASE** | REMOTE / WORLDWIDE |
+<sub>Next.js · React · TypeScript · Tailwind · Nest.js · Node.js · Python · Prisma · PostgreSQL · Redis · Docker · Git · Vercel</sub>
 
 <br>
 
-```text
-███████████████████████████████████████████████████
-BUILT WITHOUT DECORATION. © 2026 RONAL.
-███████████████████████████████████████████████████
-```
+<sub>Learning now · Aprendiendo ahora → <b>Rust</b></sub>
+
+</div>
+
+<br>
+
+## ✦ Featured Projects · Proyectos
+
+| | Project | Stack | |
+| :-: | :-- | :-- | :-: |
+| 🛒 | **E-Commerce Platform**<br><sub>Payments, inventory and admin panel</sub> | `Next.js` `tRPC` `Prisma` `Stripe` | [Code](https://github.com/AresAnalytics/REPO-NAME) |
+| 📊 | **SaaS Dashboard**<br><sub>Analytics, reports and collaboration</sub> | `Next.js` `TypeScript` `Redis` `Docker` | [Code](https://github.com/AresAnalytics/REPO-NAME) |
+| 🤝 | **CRM System**<br><sub>Pipeline, automation and reporting</sub> | `Next.js` `WebSocket` `PostgreSQL` | [Code](https://github.com/AresAnalytics/REPO-NAME) |
+| 🎮 | **Plataformas 2D**<br><sub>Platformer game with level editor</sub> | `JavaScript` `three.js` | [Code](https://github.com/AresAnalytics/REPO-NAME) |
+
+<br>
+
+## ✦ Principles · Principios
+
+<div align="center">
+
+| 🧱 Clean architecture | 🎯 Simplicity first | 🔒 Secure by default | 🧬 Type safety |
+| :-: | :-: | :-: | :-: |
+| <sub>Escalable y mantenible</sub> | <sub>Claro antes que ingenioso</sub> | <sub>Seguridad desde el día uno</sub> | <sub>TypeScript, no opcional</sub> |
+
+</div>
+
+<br>
+
+## ✦ GitHub Stats
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=AresAnalytics&show_icons=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=00D4FF&icon_color=7A00FF&text_color=C9D1D9&border_color=1F6FEB" alt="Stats">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AresAnalytics&layout=compact&hide_border=false&border_radius=12&bg_color=0D1117&title_color=00D4FF&icon_color=7A00FF&text_color=C9D1D9&border_color=1F6FEB" alt="Top languages">
+
+<img src="https://streak-stats.demolab.com/?user=AresAnalytics&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=00D4FF&fire=7A00FF&currStreakLabel=00D4FF" alt="Streak" height="150">
+
+</div>
+
+<br>
+
+## ✦ Contact · Contacto
+
+<div align="center">
+
+<a href="mailto:ronaldoares77@gmail.com"><img src="https://img.shields.io/badge/ronaldoares77@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4FF&labelColor=0D1117&color=1F6FEB" alt="Email"></a>
+<a href="https://ronal-dev.vercel.app"><img src="https://img.shields.io/badge/ronal--dev.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=00D4FF&color=1F6FEB" alt="Web"></a>
+<a href="https://github.com/AresAnalytics"><img src="https://img.shields.io/badge/@AresAnalytics-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF&color=1F6FEB" alt="GitHub"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7A00FF,50:0066FF,100:00D4FF&section=footer" width="100%" alt="footer">
+
+</div>
