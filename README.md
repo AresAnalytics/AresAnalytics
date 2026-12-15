@@ -16,21 +16,7 @@
 
 </div>
 
-<br>
 
-```text
-╭───────────────────────────────────────────────╮
-│ ●  ●  ●            ronal@dev ~ whoami         │
-├───────────────────────────────────────────────┤
-│ › role     Fullstack Developer                │
-│ › focus    Web Apps & Systems                 │
-│ › stack    Next.js · Nest.js · React · Python │
-│ › infra    Docker · PostgreSQL · Redis        │
-│ › status   ● open to work                     │
-╰───────────────────────────────────────────────╯
-```
-
-<br>
 
 ## ✦ About · Sobre mí
 
