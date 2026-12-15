@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00D4FF,50:0066FF,100:7A00FF&text=Ronal&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20Web%20Apps%20%26%20Systems&descSize=20&descAlignY=60&animation=fadeIn&section=header" alt="Ronal banner" width="100%">
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=640&height=40&lines=Building+scalable+web+apps;Creando+aplicaciones+web+y+sistemas;Next.js+%C2%B7+Nest.js+%C2%B7+React+%C2%B7+Python;Open+to+work+%C2%B7+Disponible+para+trabajar" alt="typing">
 
